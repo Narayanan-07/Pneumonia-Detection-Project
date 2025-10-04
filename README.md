@@ -31,7 +31,7 @@ Follow these instructions to get a copy of the project up and running on your lo
 
 1.  **Clone the Repository:**
     ```bash
-    git clone [Your-GitHub-Repository-Link]
+    git clone https://github.com/Narayanan-07/Pneumonia-Detection-Project
     cd Pneumonia-Detection-Project
     ```
 

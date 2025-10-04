@@ -1,0 +1,15 @@
+# Python temporary files
+__pycache__/
+.ipynb_checkpoints
+
+# Virtual environment folders
+venv/
+ENV/
+env/
+
+# Large files and generated outputs - Do not track with Git
+/Models/
+/Outputs/
+/Test Images/
+*.pth
+*.h5
